@@ -9,7 +9,7 @@ Markdown summary using the Groq API.
 
 ## Live demo
 
-Deployment to Render is pending.
+[Open the live app](https://ai-website-summarizer-k7iz.onrender.com)
 
 ## Run locally
 
