@@ -3,9 +3,13 @@
 Enter a website URL to fetch its page content and generate a short, friendly
 Markdown summary using the Groq API.
 
+## Repository
+
+[GitHub repository](https://github.com/IAmMarvel/AI-Website-Summarizer)
+
 ## Live demo
 
-Deployment to Hugging Face Spaces is pending account authentication.
+Deployment to Render is pending.
 
 ## Run locally
 
@@ -28,8 +32,14 @@ Deployment to Hugging Face Spaces is pending account authentication.
    python app.py
    ```
 
-## Deploy to Hugging Face Spaces
+## Deploy to Render
 
-Create a Gradio Space, upload these project files, and add `GROQ_API_KEY` under
-the Space's **Settings → Variables and secrets** as a secret. Never commit your
-`.env` file or expose the key in the README.
+1. Create a **Web Service** on Render and connect the GitHub repository above.
+2. Set the build command to `pip install -r requirements.txt` and the start
+   command to `python app.py`.
+3. Choose the **Free** instance type.
+4. Add `GROQ_API_KEY` as an environment variable, then deploy.
+
+Render's free web services spin down after inactivity and may take about a
+minute to start again. Never commit your `.env` file or expose the key in the
+README.

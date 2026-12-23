@@ -1,4 +1,6 @@
 # pip install gradio
+import os
+
 import gradio as gr
 from summarizer import summarize
 
@@ -7,4 +9,7 @@ gr.Interface(
     inputs=gr.Textbox(label="Website URL"),
     outputs=gr.Markdown(label="Summary"),
     title="🔎 AI Website Summarizer",
-).launch()
+).launch(
+    server_name="0.0.0.0",
+    server_port=int(os.getenv("PORT", "7860")),
+)
