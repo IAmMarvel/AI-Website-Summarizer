@@ -9,7 +9,8 @@ Markdown summary using the Groq API.
 
 ## Live demo
 
-[Open the live app](https://ai-website-summarizer-k7iz.onrender.com)
+- [Website Summarizer](https://ai-website-summarizer-k7iz.onrender.com)
+- LLM Arena: deployment pending.
 
 ## Run locally
 
@@ -32,13 +33,19 @@ Markdown summary using the Groq API.
    python app.py
    ```
 
+   To run the LLM Arena locally instead:
+
+   ```bash
+   python arena_app.py
+   ```
+
 ## Deploy to Render
 
-1. Create a **Web Service** on Render and connect the GitHub repository above.
-2. Set the build command to `pip install -r requirements.txt` and the start
-   command to `python app.py`.
-3. Choose the **Free** instance type.
-4. Add `GROQ_API_KEY` as an environment variable, then deploy.
+Deploy the Website Summarizer as a **Web Service** on Render using
+`python app.py`. For the LLM Arena, create a separate Web Service from the same
+repository and use `python arena_app.py`. For both services, set the build
+command to `pip install -r requirements.txt`, choose the **Free** instance
+type, and add `GROQ_API_KEY` as an environment variable.
 
 Render's free web services spin down after inactivity and may take about a
 minute to start again. Never commit your `.env` file or expose the key in the
