@@ -10,7 +10,7 @@ Markdown summary using the Groq API.
 ## Live demo
 
 - [Website Summarizer](https://ai-website-summarizer-k7iz.onrender.com)
-- LLM Arena: deployment pending.
+- [LLM Arena](https://llm-arena-n1f4.onrender.com)
 
 ## Run locally
 
