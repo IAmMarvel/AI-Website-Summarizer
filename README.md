@@ -9,8 +9,8 @@ Markdown summary using the Groq API.
 
 ## Live demo
 
-- [Website Summarizer](https://ai-website-summarizer-k7iz.onrender.com)
-- [LLM Arena](https://llm-arena-n1f4.onrender.com)
+- [Combined app: Website Summarizer, Smart Shop Assistant, and LLM Arena](https://llm-arena-n1f4.onrender.com)
+- [Standalone Website Summarizer](https://ai-website-summarizer-k7iz.onrender.com)
 
 ## Run locally
 
