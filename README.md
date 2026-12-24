@@ -33,7 +33,8 @@ Markdown summary using the Groq API.
    python app.py
    ```
 
-   To run the LLM Arena locally instead:
+   This opens the Website Summarizer, Smart Shop Assistant, and LLM Arena as
+   tabs. To run the Arena on its own instead:
 
    ```bash
    python arena_app.py
@@ -41,11 +42,11 @@ Markdown summary using the Groq API.
 
 ## Deploy to Render
 
-Deploy the Website Summarizer as a **Web Service** on Render using
-`python app.py`. For the LLM Arena, create a separate Web Service from the same
-repository and use `python arena_app.py`. For both services, set the build
-command to `pip install -r requirements.txt`, choose the **Free** instance
-type, and add `GROQ_API_KEY` as an environment variable.
+Deploy the combined app as a **Web Service** on Render using `python app.py`.
+To keep a separate Arena service, use `python arena_app.py` for that service.
+For either service, set the build command to `pip install -r requirements.txt`,
+choose the **Free** instance type, and add `GROQ_API_KEY` as an environment
+variable.
 
 Render's free web services spin down after inactivity and may take about a
 minute to start again. Never commit your `.env` file or expose the key in the

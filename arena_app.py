@@ -25,7 +25,7 @@ def battle(prompt):
 def vote(label):
     return f"🗳️ Thanks! You voted: **{label}**"   # in real apps, save this to a file/DB
 
-with gr.Blocks(title="LLM Arena") as demo:
+def build_arena_tab():
     gr.Markdown("# 🥊 LLM Arena — one prompt, two models")
     prompt = gr.Textbox(label="Ask both models the same thing")
     go = gr.Button("⚔️ Battle!", variant="primary")
@@ -50,7 +50,15 @@ with gr.Blocks(title="LLM Arena") as demo:
     up_b.click(lambda: vote("👍 Model B"), outputs=verdict)
     down_b.click(lambda: vote("👎 Model B"), outputs=verdict)
 
-demo.launch(
-    server_name="0.0.0.0",
-    server_port=int(os.getenv("PORT", "7860")),
-)
+
+def create_arena_app():
+    with gr.Blocks(title="LLM Arena") as demo:
+        build_arena_tab()
+    return demo
+
+
+if __name__ == "__main__":
+    create_arena_app().launch(
+        server_name="0.0.0.0",
+        server_port=int(os.getenv("PORT", "7860")),
+    )
